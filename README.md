@@ -1,6 +1,6 @@
 # Hi, I'm Tamim Hussein 👋
 
-**Bioinformatics Master's student** with a growing portfolio spanning **structural biology, genomics algorithms, and statistical modeling**. I like turning messy biological and environmental data into rigorous, reproducible analyses — and building the tools to get there from scratch when off-the-shelf software isn't enough.
+**Bioinformatics Master's student** at uhasselt with a growing portfolio spanning **structural biology, genomics algorithms, and statistical modeling**. I like turning messy biological and environmental data into rigorous, reproducible analyses — and building the tools to get there from scratch when off-the-shelf software isn't enough.
 
 ---
 
@@ -37,10 +37,10 @@ Statistical analysis of how projected 2070 climate scenarios affect pear yield, 
 
 ## 🛠️ Toolbox
 
-`Python` · `R` · `ChimeraX` · `BLAST` · Generalized Linear Mixed Models · Structural bioinformatics · Graph-based algorithms
+`Python` · `R` · Generalized Linear Mixed Models · Structural bioinformatics · Graph-based algorithms
 
 ---
 
 ## 📫 Let's connect
 
-Open to bioinformatics, computational biology, and data science roles where I can apply both the statistical and software engineering sides of this work. Feel free to explore the repos above or reach out directly.
+Feel free to explore the repos above or reach out directly.
